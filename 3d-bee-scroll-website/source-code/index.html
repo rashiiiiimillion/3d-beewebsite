@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D bee scroll animation</title>
+    <meta name="claude:search" content="A Three.js and GSAP scroll animation website where a 3D bee flies to a new spot in each section as you scroll down, over a green garden background with flowers and leaves. A demo build of the open-source ThreeJs-Animation-Scroll tutorial project.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="content-fit">
+            <div class="logo">LunDev</div>
+            <nav>
+                <ul>
+                    <li>Contacts</li>
+                    <li>Category</li>
+                    <li>Login</li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div class="section" id="banner">
+        <div class="content-fit">
+            <div class="title" data-before="WEBSITEDESIGN">3D ANIMATION</div>
+        </div>
+        <img src="img/flower.webp" class="decorate" alt="" style="width: 50vw; bottom: 0; right: 0;">
+        <img src="img/leaf.webp" class="decorate" alt="" style="width: 30vw; bottom: 0; left: 0;">
+    </div>
+    <div class="section" id="intro">
+        <div class="content-fit">
+            <div class="number">01</div>
+            <div class="des">
+                <div class="title">3d animation design for website</div>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatibus voluptas a porro libero
+                    recusandae quae, aut ratione, incidunt laborum, necessitatibus similique enim doloremque ex.
+                    Laudantium obcaecati aspernatur doloremque illo beatae, maxime hic itaque consequatur nisi
+                    accusantium veritatis, voluptatem ratione! Placeat numquam nisi reiciendis harum quibusdam tempore
+                    eaque deleniti accusantium, veniam quae eos sed, asperiores laborum corporis odit mollitia
+                    consequatur adipisci? Quibusdam quis eos debitis non esse blanditiis laudantium rerum odit tempora?
+                    Corrupti maiores velit consequuntur cupiditate reiciendis similique provident repudiandae.</p>
+            </div>
+        </div>
+    </div>
+    <div class="section" id="description">
+        <div class="content-fit">
+            <div class="number">02</div>
+            <div class="des">
+                <div class="title">LUNDEV</div>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatibus voluptas a porro libero
+                    recusandae quae, aut ratione, incidunt laborum, necessitatibus similique enim doloremque ex.
+                    Laudantium obcaecati aspernatur doloremque illo beatae, maxime hic itaque consequatur nisi
+                    accusantium veritatis, voluptatem ratione! Placeat numquam nisi reiciendis harum quibusdam tempore
+                    eaque deleniti accusantium, veniam quae eos sed, asperiores laborum corporis odit mollitia
+                    consequatur adipisci? Quibusdam quis eos debitis non esse blanditiis laudantium rerum odit tempora?
+                    Corrupti maiores velit consequuntur cupiditate reiciendis similique provident repudiandae.</p>
+            </div>
+        </div>
+        <img src="img/leaf1.webp" class="decorate" alt="" style="width: 70vw; bottom: 0; right: 0; z-index: 101;">
+    </div>
+    <div class="section" id="contact">
+        <div class="content-fit">
+            <div class="number">03</div>
+            <div class="des">
+                <div class="title">CONTACT</div>
+                <table>
+                    <tr>
+                        <td>Name</td>
+                        <td>Rashith</td>
+                    </tr>
+                    <tr>
+                        <td>Email</td>
+                        <td>rashithdeen1224@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <td>Phone</td>
+                        <td>8072224954</td>
+                    </tr>
+                </table>
+                <div class="sign">Rashith</div>
+            </div>
+        </div>
+    </div>
+</body>
+
+
+<div id="container3D"></div>
+<script src="bee-model.js"></script>
+<script type="module" src="app.js"></script>
+</html>
